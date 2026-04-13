@@ -1,0 +1,32 @@
+<div class="container">
+    <div class="col mt-3">
+        <form>
+
+            <div class="row">
+                <label for="Codigo" class="form-label">Código</label>
+                <input type="number" class="form-control form-control-sm" [(ngModel)] = "callType.codigo" name="codigo">
+            </div>
+
+            <div class="row mt-2">
+                <label for="Codigo" class="form-label">Assunto</label>
+                <input type="text" class="form-control form-control-sm" [(ngModel)] = "callType.assunto" name="assunto">
+            </div>
+
+            <div class="row mt-2">
+                <label for="Codigo" class="form-label">Prioridade</label>
+                <input type="text" class="form-control form-control-sm" [(ngModel)] = "callType.prioridade" name="prioridade">
+            </div>
+
+            <div class="row mt-2">
+                <label for="Codigo" class="form-label">Detalhes</label>
+                <textarea class="form-control form-control-sm" [(ngModel)] = "callType.detalhes" name="detalhes"> </textarea>
+            </div>
+            
+            <div class="row mt-3">
+                <button type="submit" class="btn btn-primary" (click)="gravar()">Gravar</button>
+                <a href="/" class="btn btn-danger mt-1">Voltar</a>
+            </div>
+            
+        </form>
+    </div>
+</div>

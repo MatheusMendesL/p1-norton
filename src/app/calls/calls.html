@@ -1,0 +1,21 @@
+<div class="container-fluid">
+    <div class="col d-flex justify-content-between mt-2">
+        <h1>Lista de chamadas</h1>
+        <a href="/newCall" class="btn btn-success"><p class="mt-2">Adicionar Chamada</p></a>
+    </div>
+
+    <table class="table table-striped">
+        <thead>
+            <th>Codigo</th>
+            <th>Assunto</th>
+            <th>Prioridade</th>
+        </thead>
+        @for(obj of lista; track obj.codigo){
+            <tr>
+                <td>{{ obj.codigo }}</td>
+                <td>{{ obj.assunto }}</td>
+                <td>{{ obj.prioridade }}</td>
+            </tr>
+        }
+    </table>
+</div>
